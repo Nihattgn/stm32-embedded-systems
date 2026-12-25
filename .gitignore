@@ -1,0 +1,11 @@
+Debug/
+Release/
+Drivers/
+Middlewares/
+.settings/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
